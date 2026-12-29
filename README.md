@@ -33,6 +33,10 @@ The repository is at its documentation stage. Selected technical studies and rep
 
 ## Maintainer
 
-[Kateryna Dmitriieva](https://github.com/kateryna-dmitriieva) — independent research project, with AI-assisted implementation, documentation and review.
+[Kateryna Dmitriieva](https://github.com/kateryna-dmitriieva) — Project Founder & Research Coordinator.
+
+QuantLab is an independent quantitative research initiative that integrates AI-assisted research, implementation, and validation.
+
+## Research Disclaimer
 
 QuantLab is intended for research and educational purposes only. It is not a trading service or an investment recommendation. No live trading is conducted as part of this project.
