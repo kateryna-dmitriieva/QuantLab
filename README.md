@@ -35,11 +35,11 @@ The repository contains foundational research documentation and a reproducible s
 
 | Study | Scope | Evidence |
 | --- | --- | --- |
-| [PUB-002 — Financial Time Series Data Quality & Validation](research/002-data-quality/README.md) | Designed synthetic OHLC validation | 50 local tests passed; 11 fixture/core files reproduced byte for byte |
+| [PUB-002 - Financial Time Series Data Quality & Validation](research/002-data-quality/README.md) | Designed synthetic OHLC validation | 50 local tests passed; 11 fixture/core files reproduced byte for byte |
 
 ## Maintainer
 
-[Kateryna Dmitriieva](https://github.com/kateryna-dmitriieva) — Project Founder & Research Coordinator.
+[Kateryna Dmitriieva](https://github.com/kateryna-dmitriieva) - Project Founder & Research Coordinator.
 
 QuantLab is an independent quantitative research initiative that integrates AI-assisted research, implementation, and validation.
 

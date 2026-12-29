@@ -1,4 +1,4 @@
-# PUB-002 — Financial Time Series Data Quality & Validation
+# PUB-002 - Financial Time Series Data Quality & Validation
 
 **Research type:** Synthetic, designed validation study  
 **Status:** Executed and reproduced locally; not independently replicated  

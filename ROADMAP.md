@@ -9,7 +9,7 @@ This roadmap describes the intended sequence of material in this repository. A p
 | PUB-003 | Temporal Integrity and Look-Ahead Bias Prevention | PUB-002 | Planned |
 | PUB-004 | Statistical Validation Under Dependent Observations | PUB-002, PUB-003 | Planned |
 | PUB-005 | Statistical Power and Minimum Detectable Effects | PUB-004 | Planned |
-| PUB-006 | Empirical Market Pattern Discovery: Methodological Findings | PUB-003–PUB-005 | Planned |
+| PUB-006 | Empirical Market Pattern Discovery: Methodological Findings | PUB-003 to PUB-005 | Planned |
 | PUB-007 | Academic Research and Replication | Relevant data and statistical validation | Planned |
 | PUB-008 | Adaptive Volatility and Regime Detection | Relevant data and statistical validation | Planned |
 | PUB-009 | External Quantitative Framework Evaluation | Relevant validation standards | Planned |

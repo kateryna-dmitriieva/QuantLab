@@ -9,7 +9,7 @@ The protocol and fault oracle were specified before the fixture audit was execut
 ## Inputs and denominator
 
 - Two fictional instruments: SYN_A and SYN_B.
-- Two explicitly declared UTC intervals per instrument on 2022-01-03: 09:00–10:00 and 10:15–11:15, half-open [start, end).
+- Two explicitly declared UTC intervals per instrument on 2022-01-03: 09:00-10:00 and 10:15-11:15, half-open [start, end).
 - Minute labels are interval starts. Each instrument has 120 expected keys, and the total denominator is 240.
 - All intervals are fictional observation schedules; no exchange calendar or historical prices are implied. The planned 15-minute break is outside the expected grid.
 - Prices are deterministic, artificial positive decimal values. The six required CSV fields are instrument, timestamp, open, high, low and close.

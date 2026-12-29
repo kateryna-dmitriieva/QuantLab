@@ -1,4 +1,4 @@
-# PUB-002 — Synthetic data quality audit report
+# PUB-002 - Synthetic data quality audit report
 
 **Result:** Local controlled experiment passed its predefined acceptance criteria.
 
@@ -6,7 +6,7 @@
 
 How does a known set of time-series data defects affect record counts, coverage and observation usability, and can a conservative validator distinguish these concepts?
 
-The study uses two fictional instruments, SYN_A and SYN_B, with two explicit half-open UTC observation windows per instrument on a fictional 2022-01-03 schedule. Every minute inside those windows is expected; the planned 15-minute break is excluded. The common denominator is 240 instrument–minute keys. Prices are artificial deterministic decimals, not market observations.
+The study uses two fictional instruments, SYN_A and SYN_B, with two explicit half-open UTC observation windows per instrument on a fictional 2022-01-03 schedule. Every minute inside those windows is expected; the planned 15-minute break is excluded. The common denominator is 240 instrument-minute keys. Prices are artificial deterministic decimals, not market observations.
 
 The challenge fixture introduces four deleted rows, timestamp-label errors, exact and conflicting duplicate payloads, invalid prices, an ordering anomaly and unexpected records. See the [predefined protocol](../study_protocol.md) for all affected keys and expected counts. The protocol is a hand-counted designed oracle, not a blinded external preregistration.
 
@@ -17,7 +17,7 @@ The challenge fixture introduces four deleted rows, timestamp-label errors, exac
 3. Accept explicit ISO-style UTC or numeric-offset timestamps only; normalise to UTC minute starts. Reject unknown or missing offsets, malformed dates and non-minute timestamps. The calendar itself requires canonical UTC labels.
 4. Use only declared instruments and the explicit expected grid. Report descending time transitions within expected observations per instrument as a diagnostic; do not treat order alone as a price defect.
 5. Require every OHLC value to be plain-decimal, finite and strictly positive. For valid individual values require high ≥ max(open, close, low) and low ≤ min(open, close).
-6. Group by canonical instrument–minute key. Reject every member of any duplicate group; distinguish identical payload text from differing payload text. Do not select or repair a candidate silently.
+6. Group by canonical instrument-minute key. Reject every member of any duplicate group; distinguish identical payload text from differing payload text. Do not select or repair a candidate silently.
 7. Classify each expected key exactly once as usable, missing, duplicate or invalid singleton payload. Separately report rejected source records and potentially overlapping reason flags.
 
 Usable coverage (%) = 100 × usable expected keys / total expected keys.
