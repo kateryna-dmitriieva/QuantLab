@@ -1,0 +1,40 @@
+test_bad_bar_availability (test_temporal.EdgeTests.test_bad_bar_availability) ... ok
+test_bad_close_rejected (test_temporal.EdgeTests.test_bad_close_rejected) ... ok
+test_before_any_event_none (test_temporal.EdgeTests.test_before_any_event_none) ... ok
+test_decision_at_cutoff_purged (test_temporal.EdgeTests.test_decision_at_cutoff_purged) ... ok
+test_duplicate_revision_keys (test_temporal.EdgeTests.test_duplicate_revision_keys) ... ok
+test_event_publication_before_observation (test_temporal.EdgeTests.test_event_publication_before_observation) ... ok
+test_future_revision_not_selected (test_temporal.EdgeTests.test_future_revision_not_selected) ... ok
+test_inclusive_availability_tie (test_temporal.EdgeTests.test_inclusive_availability_tie) ... ok
+test_label_available_exactly_at_cutoff_purged (test_temporal.EdgeTests.test_label_available_exactly_at_cutoff_purged) ... ok
+test_label_before_cutoff_admitted (test_temporal.EdgeTests.test_label_before_cutoff_admitted) ... ok
+test_label_before_decision_rejected (test_temporal.EdgeTests.test_label_before_decision_rejected) ... ok
+test_late_old_event_does_not_displace_newer (test_temporal.EdgeTests.test_late_old_event_does_not_displace_newer) ... ok
+test_lineage_contract_rejected (test_temporal.EdgeTests.test_lineage_contract_rejected) ... ok
+test_mean_arithmetic (test_temporal.EdgeTests.test_mean_arithmetic) ... ok
+test_naive_utc_rejected (test_temporal.EdgeTests.test_naive_utc_rejected) ... ok
+test_noncanonical_offset_rejected (test_temporal.EdgeTests.test_noncanonical_offset_rejected) ... ok
+test_nonconsecutive_rolling_window (test_temporal.EdgeTests.test_nonconsecutive_rolling_window) ... ok
+test_off_grid_minute_rejected (test_temporal.EdgeTests.test_off_grid_minute_rejected) ... ok
+test_pinned_dependency_tamper (test_temporal.EdgeTests.test_pinned_dependency_tamper) ... ok
+test_revision_order_invariance (test_temporal.EdgeTests.test_revision_order_invariance) ... ok
+test_wrong_width_rejected (test_temporal.EdgeTests.test_wrong_width_rejected) ... ok
+test_all_causal_prefixes (test_temporal.StudyOracleTests.test_all_causal_prefixes) ... ok
+test_causal_lineage_no_future (test_temporal.StudyOracleTests.test_causal_lineage_no_future) ... ok
+test_dependency_count (test_temporal.StudyOracleTests.test_dependency_count) ... ok
+test_exact_bar_oracle (test_temporal.StudyOracleTests.test_exact_bar_oracle) ... ok
+test_exact_revision_oracle (test_temporal.StudyOracleTests.test_exact_revision_oracle) ... ok
+test_exact_split_oracle (test_temporal.StudyOracleTests.test_exact_split_oracle) ... ok
+test_missing_strict_latest (test_temporal.StudyOracleTests.test_missing_strict_latest) ... ok
+test_missing_strict_rolling (test_temporal.StudyOracleTests.test_missing_strict_rolling) ... ok
+test_naive_lineage_every_present_leaks (test_temporal.StudyOracleTests.test_naive_lineage_every_present_leaks) ... ok
+test_naive_prefix_changes_if_present (test_temporal.StudyOracleTests.test_naive_prefix_changes_if_present) ... ok
+test_partition (test_temporal.StudyOracleTests.test_partition) ... ok
+test_results_reproduce_byte_for_byte (test_temporal.StudyOracleTests.test_results_reproduce_byte_for_byte) ... ok
+test_revision_counts (test_temporal.StudyOracleTests.test_revision_counts) ... ok
+test_session_reset (test_temporal.StudyOracleTests.test_session_reset) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 0.318s
+
+OK

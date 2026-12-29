@@ -2,6 +2,15 @@
 
 This file records changes to the documentation and research material included in this repository. It does not represent the complete internal research history. Entries identify publication packages, not official GitHub releases.
 
+## PUB-003 - Temporal Integrity & Look-Ahead Bias Prevention
+
+- Reuse five exact PUB-002 synthetic-study dependencies, with integrity checks.
+- Compare deliberately faulty timestamp-only features with availability-aware source lineage.
+- Demonstrate point-in-time revision selection, prefix checks and a chronological label boundary.
+- Include 35 passing local tests, four reproduced core result files and the measured synthetic outputs.
+
+No real market data, fitted model or trading performance is included.
+
 ## PUB-002 - Financial Time Series Data Quality
 
 - Add a predefined synthetic OHLC study with deterministic fixtures, explicit observation intervals and an integrity manifest.

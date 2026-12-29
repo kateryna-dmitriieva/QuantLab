@@ -1,0 +1,30 @@
+{
+  "files": {
+    "data/calendar.json": {
+      "bytes": 637,
+      "git_blob_sha": "f560bf4210f06cc9b6c6f4f00cd50f83e17858e4",
+      "sha256": "65892483d52718cbc077edcc38e23343b7bb70feff50304ec2d1220aa1b3a7af"
+    },
+    "data/challenge.csv": {
+      "bytes": 14247,
+      "git_blob_sha": "9e3818dd4ffe9409bc3ddbdf12802bc55c896b50",
+      "sha256": "1c171d8653840fe97ba44b8f6cb4d6fb614aa1b70e99b286b53108bc865d1a4e"
+    },
+    "data/clean.csv": {
+      "bytes": 14197,
+      "git_blob_sha": "7fb7aa7d1ad120ee67047b7f4bf5df1731e59e3a",
+      "sha256": "a55eb6b0fc6964f1270039db366f189ca91741065f5b9ef92903efe6cb9914cb"
+    },
+    "data/manifest.json": {
+      "bytes": 445,
+      "git_blob_sha": "478fb5d5132feab8b644902b5271b13c5a1feca1",
+      "sha256": "55b76f0acea4068bc631db9e3c4dfe0495dd6d735a1a22e2c46ab482471b0bf4"
+    },
+    "data_validator.py": {
+      "bytes": 14288,
+      "git_blob_sha": "b146589eede6ceae42b31636b4000a71a97a89c8",
+      "sha256": "d31d123dc9205f8784f9ef9cfde3bbd38b017bcdfd947a6464e826148484a385"
+    }
+  },
+  "publication": "PUB-002"
+}
