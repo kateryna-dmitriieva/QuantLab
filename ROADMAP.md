@@ -1,0 +1,23 @@
+# Publication roadmap
+
+This roadmap describes the intended sequence of material in this repository. A planned publication is not evidence that the underlying study has been completed or validated.
+
+| Publication | Proposed subject | Dependency | Publication status |
+| --- | --- | --- | --- |
+| PUB-001 | Research Foundation | None | Unreleased |
+| PUB-002 | Financial Time Series Data Quality | PUB-001 | Planned |
+| PUB-003 | Temporal Integrity and Look-Ahead Bias Prevention | PUB-002 | Planned |
+| PUB-004 | Statistical Validation Under Dependent Observations | PUB-002, PUB-003 | Planned |
+| PUB-005 | Statistical Power and Minimum Detectable Effects | PUB-004 | Planned |
+| PUB-006 | Empirical Market Pattern Discovery: Methodological Findings | PUB-003–PUB-005 | Planned |
+| PUB-007 | Academic Research and Replication | Relevant data and statistical validation | Planned |
+| PUB-008 | Adaptive Volatility and Regime Detection | Relevant data and statistical validation | Planned |
+| PUB-009 | External Quantitative Framework Evaluation | Relevant validation standards | Planned |
+
+## Release policy
+
+Each technical publication will be considered for release only after its scope, numerical claims, tests, limitations and redistribution rights have been reviewed.
+
+The first technical publication is intended to demonstrate data validation on a small reproducible example. Later studies will build on the same research standards and explicitly identify their inputs, methods and limitations.
+
+The roadmap may be revised as research questions develop or external constraints prevent a planned investigation. Revisions should preserve the record of previous publication decisions.

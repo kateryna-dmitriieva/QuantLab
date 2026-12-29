@@ -1,2 +1,38 @@
 # QuantLab
-Independent quantitative research project focused on financial data analysis, statistical validation, empirical research, and reproducible modelling.
+
+**Independent Quantitative Research & Development**
+
+QuantLab is an independent, AI-assisted research initiative exploring financial time series, empirical market behaviour and the reliability of quantitative methods. It emphasises reproducible analysis, statistical discipline and transparent reporting of uncertainty, rather than the pursuit of isolated backtest results.
+
+## Research objectives
+
+- Establish reliable data preparation and validation procedures for financial time series.
+- Investigate empirical market hypotheses using information available at the time of each observation or decision.
+- Evaluate statistical evidence under dependence, multiple testing and limited sample sizes.
+- Examine volatility, changing market regimes and model stability.
+- Assess whether observed effects remain meaningful after reasonable assumptions about transaction costs and implementation constraints.
+
+## Research workflow
+
+Data validation → hypothesis definition → implementation and testing → statistical evaluation → independent review where feasible → documented conclusions.
+
+Each published study will distinguish assumptions, executed computations, validated findings and unresolved limitations. Negative and inconclusive results are part of the research record.
+
+## Repository guide
+
+| Document | Purpose |
+| --- | --- |
+| [Research framework](docs/research-framework.md) | Research questions, scope and workflow |
+| [Research principles](docs/research-principles.md) | Standards for data, inference and reproducibility |
+| [Publication roadmap](ROADMAP.md) | Planned sequence of selected research releases |
+| [Changelog](CHANGELOG.md) | Changes to this repository |
+
+## Current status
+
+The repository is at its documentation stage. Selected technical studies and reproducible experiments will be added progressively after review. This repository does not yet contain empirical evidence, executable trading strategies or a validated model.
+
+## Maintainer
+
+[Kateryna Dmitriieva](https://github.com/kateryna-dmitriieva) — independent research project, with AI-assisted implementation, documentation and review.
+
+QuantLab is intended for research and educational purposes only. It is not a trading service or an investment recommendation. No live trading is conducted as part of this project.
