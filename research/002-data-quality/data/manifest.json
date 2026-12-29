@@ -1,0 +1,17 @@
+{
+  "algorithm": "SHA-256",
+  "files": {
+    "calendar.json": {
+      "bytes": 637,
+      "sha256": "65892483d52718cbc077edcc38e23343b7bb70feff50304ec2d1220aa1b3a7af"
+    },
+    "challenge.csv": {
+      "bytes": 14247,
+      "sha256": "1c171d8653840fe97ba44b8f6cb4d6fb614aa1b70e99b286b53108bc865d1a4e"
+    },
+    "clean.csv": {
+      "bytes": 14197,
+      "sha256": "a55eb6b0fc6964f1270039db366f189ca91741065f5b9ef92903efe6cb9914cb"
+    }
+  }
+}

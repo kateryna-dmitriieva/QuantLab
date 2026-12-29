@@ -29,7 +29,13 @@ Each published study will distinguish assumptions, executed computations, valida
 
 ## Current status
 
-The repository is at its documentation stage. Selected technical studies and reproducible experiments will be added progressively after review. This repository does not yet contain empirical evidence, executable trading strategies or a validated model.
+The repository contains foundational research documentation and a reproducible synthetic data-quality study. Further technical studies will be added after review. It does not yet contain empirical market evidence, executable trading strategies or a validated market model.
+
+## Selected research studies
+
+| Study | Scope | Evidence |
+| --- | --- | --- |
+| [PUB-002 — Financial Time Series Data Quality & Validation](research/002-data-quality/README.md) | Designed synthetic OHLC validation | 50 local tests passed; 11 fixture/core files reproduced byte for byte |
 
 ## Maintainer
 

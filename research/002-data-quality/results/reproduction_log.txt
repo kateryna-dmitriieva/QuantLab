@@ -1,0 +1,56 @@
+PASS: 11/11 checked-in fixture/core output files match.
+test_bad_csv (test_validator.AuditTests.test_bad_csv) ... ok
+test_bad_header (test_validator.AuditTests.test_bad_header) ... ok
+test_bad_utf8 (test_validator.AuditTests.test_bad_utf8) ... ok
+test_bad_width (test_validator.AuditTests.test_bad_width) ... ok
+test_challenge_counts (test_validator.AuditTests.test_challenge_counts) ... ok
+test_clean_oracle (test_validator.AuditTests.test_clean_oracle) ... ok
+test_duplicate_classification (test_validator.AuditTests.test_duplicate_classification) ... ok
+test_empty_rows (test_validator.AuditTests.test_empty_rows) ... ok
+test_every_affected_key (test_validator.AuditTests.test_every_affected_key) ... ok
+test_invalid_payload_duplicate_with_overlapping_reasons (test_validator.AuditTests.test_invalid_payload_duplicate_with_overlapping_reasons) ... ok
+test_no_fill_no_silent_dedup (test_validator.AuditTests.test_no_fill_no_silent_dedup) ... ok
+test_normalised_offset_control (test_validator.AuditTests.test_normalised_offset_control) ... ok
+test_order_diagnostic_not_rejection (test_validator.AuditTests.test_order_diagnostic_not_rejection) ... ok
+test_outside_expected_end (test_validator.AuditTests.test_outside_expected_end) ... ok
+test_per_instrument_oracle (test_validator.AuditTests.test_per_instrument_oracle) ... ok
+test_reason_oracle (test_validator.AuditTests.test_reason_oracle) ... ok
+test_same_payload_different_offset (test_validator.AuditTests.test_same_payload_different_offset) ... ok
+test_contract_convention_checked (test_validator.CalendarTests.test_contract_convention_checked) ... ok
+test_empty_rejected (test_validator.CalendarTests.test_empty_rejected) ... ok
+test_half_open (test_validator.CalendarTests.test_half_open) ... ok
+test_noncanonical_rejected (test_validator.CalendarTests.test_noncanonical_rejected) ... ok
+test_overlap_rejected (test_validator.CalendarTests.test_overlap_rejected) ... ok
+test_planned_break_and_endpoint (test_validator.CalendarTests.test_planned_break_and_endpoint) ... ok
+test_reversed_rejected (test_validator.CalendarTests.test_reversed_rejected) ... ok
+test_zero_length_rejected (test_validator.CalendarTests.test_zero_length_rejected) ... ok
+test_fractional_seconds_out_of_contract (test_validator.ClockTests.test_fractional_seconds_out_of_contract) ... ok
+test_impossible_date (test_validator.ClockTests.test_impossible_date) ... ok
+test_invalid_offset_hours (test_validator.ClockTests.test_invalid_offset_hours) ... ok
+test_invalid_offset_minutes (test_validator.ClockTests.test_invalid_offset_minutes) ... ok
+test_malformed (test_validator.ClockTests.test_malformed) ... ok
+test_naive (test_validator.ClockTests.test_naive) ... ok
+test_negative_offset_date_boundary (test_validator.ClockTests.test_negative_offset_date_boundary) ... ok
+test_off_grid_seconds (test_validator.ClockTests.test_off_grid_seconds) ... ok
+test_positive_offset (test_validator.ClockTests.test_positive_offset) ... ok
+test_unknown_offset (test_validator.ClockTests.test_unknown_offset) ... ok
+test_utc (test_validator.ClockTests.test_utc) ... ok
+test_byte_reproducibility (test_validator.IntegrityTests.test_byte_reproducibility) ... ok
+test_manifest_and_bad_market_quality_are_separate (test_validator.IntegrityTests.test_manifest_and_bad_market_quality_are_separate) ... ok
+test_missing_data_file_blocks (test_validator.IntegrityTests.test_missing_data_file_blocks) ... ok
+test_same_length_tamper_blocks_before_output (test_validator.IntegrityTests.test_same_length_tamper_blocks_before_output) ... ok
+test_wrong_manifest_path (test_validator.IntegrityTests.test_wrong_manifest_path) ... ok
+test_bad_numeric (test_validator.PriceTests.test_bad_numeric) ... ok
+test_blank (test_validator.PriceTests.test_blank) ... ok
+test_flat_valid (test_validator.PriceTests.test_flat_valid) ... ok
+test_high_below_close (test_validator.PriceTests.test_high_below_close) ... ok
+test_low_above_open (test_validator.PriceTests.test_low_above_open) ... ok
+test_multiple_numeric_flags (test_validator.PriceTests.test_multiple_numeric_flags) ... ok
+test_nonfinite (test_validator.PriceTests.test_nonfinite) ... ok
+test_nonpositive (test_validator.PriceTests.test_nonpositive) ... ok
+test_valid (test_validator.PriceTests.test_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 50 tests in 0.178s
+
+OK

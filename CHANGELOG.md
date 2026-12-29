@@ -2,6 +2,15 @@
 
 This file records changes to the documentation and research material published in this repository. It does not represent the complete internal research history.
 
+## Unreleased — PUB-002: Financial Time Series Data Quality
+
+- Add a predefined synthetic OHLC study with deterministic fixtures, explicit observation intervals and an integrity manifest.
+- Include a conservative row/key validator, 50 local passing tests, and an 11-file byte-reproduction check.
+- Record the measured control and challenge results, a generated figure, interpretation and limitations.
+- Link the study from the project overview and update the publication roadmap.
+
+No real market data or trading strategy is included in this study.
+
 ## Unreleased — PUB-001: Research Foundation
 
 - Introduce the project objectives, scope and research workflow.

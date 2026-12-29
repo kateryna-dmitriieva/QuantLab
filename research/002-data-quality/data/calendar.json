@@ -1,0 +1,27 @@
+{
+  "description": "Fictional observation schedule, not an exchange calendar.",
+  "interval_end": "exclusive",
+  "intervals": [
+    {
+      "end": "2022-01-03T10:00:00Z",
+      "instrument": "SYN_A",
+      "start": "2022-01-03T09:00:00Z"
+    },
+    {
+      "end": "2022-01-03T11:15:00Z",
+      "instrument": "SYN_A",
+      "start": "2022-01-03T10:15:00Z"
+    },
+    {
+      "end": "2022-01-03T10:00:00Z",
+      "instrument": "SYN_B",
+      "start": "2022-01-03T09:00:00Z"
+    },
+    {
+      "end": "2022-01-03T11:15:00Z",
+      "instrument": "SYN_B",
+      "start": "2022-01-03T10:15:00Z"
+    }
+  ],
+  "minute_label": "interval_start"
+}

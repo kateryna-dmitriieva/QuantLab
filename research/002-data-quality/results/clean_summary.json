@@ -1,0 +1,40 @@
+{
+  "by_instrument": {
+    "SYN_A": {
+      "descending_in_session_transitions": 0,
+      "duplicate_keys": 0,
+      "expected_keys": 120,
+      "invalid_payload_keys": 0,
+      "missing_keys": 0,
+      "observed_expected_keys": 120,
+      "usable_coverage_pct": 100.0,
+      "usable_keys": 120
+    },
+    "SYN_B": {
+      "descending_in_session_transitions": 0,
+      "duplicate_keys": 0,
+      "expected_keys": 120,
+      "invalid_payload_keys": 0,
+      "missing_keys": 0,
+      "observed_expected_keys": 120,
+      "usable_coverage_pct": 100.0,
+      "usable_keys": 120
+    }
+  },
+  "descending_in_session_transitions": 0,
+  "duplicate_excess_records": 0,
+  "duplicate_key_kinds": {
+    "conflicting_payload_text": 0,
+    "same_payload_text": 0
+  },
+  "duplicate_keys": 0,
+  "expected_keys": 240,
+  "input_records": 240,
+  "invalid_payload_keys": 0,
+  "missing_keys": 0,
+  "observed_expected_keys": 240,
+  "reason_counts": {},
+  "rejected_records": 0,
+  "usable_coverage_pct": 100.0,
+  "usable_keys": 240
+}

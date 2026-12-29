@@ -1,0 +1,52 @@
+{
+  "by_instrument": {
+    "SYN_A": {
+      "descending_in_session_transitions": 1,
+      "duplicate_keys": 1,
+      "expected_keys": 120,
+      "invalid_payload_keys": 4,
+      "missing_keys": 3,
+      "observed_expected_keys": 117,
+      "usable_coverage_pct": 93.333333,
+      "usable_keys": 112
+    },
+    "SYN_B": {
+      "descending_in_session_transitions": 0,
+      "duplicate_keys": 1,
+      "expected_keys": 120,
+      "invalid_payload_keys": 3,
+      "missing_keys": 4,
+      "observed_expected_keys": 116,
+      "usable_coverage_pct": 93.333333,
+      "usable_keys": 112
+    }
+  },
+  "descending_in_session_transitions": 1,
+  "duplicate_excess_records": 2,
+  "duplicate_key_kinds": {
+    "conflicting_payload_text": 1,
+    "same_payload_text": 1
+  },
+  "duplicate_keys": 2,
+  "expected_keys": 240,
+  "input_records": 241,
+  "invalid_payload_keys": 7,
+  "missing_keys": 7,
+  "observed_expected_keys": 233,
+  "reason_counts": {
+    "DUPLICATE_KEY": 4,
+    "OHLC_ORDER": 3,
+    "OUTSIDE_SESSION": 2,
+    "PRICE_INVALID_FORMAT": 1,
+    "PRICE_MISSING": 1,
+    "PRICE_NONFINITE": 1,
+    "PRICE_NONPOSITIVE": 1,
+    "TIMESTAMP_INVALID": 1,
+    "TIMESTAMP_MISSING_OFFSET": 1,
+    "TIMESTAMP_NOT_MINUTE": 1,
+    "UNKNOWN_INSTRUMENT": 1
+  },
+  "rejected_records": 17,
+  "usable_coverage_pct": 93.333333,
+  "usable_keys": 224
+}

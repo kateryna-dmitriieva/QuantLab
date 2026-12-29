@@ -4,8 +4,8 @@ This roadmap describes the intended sequence of material in this repository. A p
 
 | Publication | Proposed subject | Dependency | Publication status |
 | --- | --- | --- | --- |
-| PUB-001 | Research Foundation | None | Unreleased |
-| PUB-002 | Financial Time Series Data Quality | PUB-001 | Planned |
+| PUB-001 | Research Foundation | None | Included (documentation) |
+| PUB-002 | Financial Time Series Data Quality | PUB-001 | Included (synthetic study) |
 | PUB-003 | Temporal Integrity and Look-Ahead Bias Prevention | PUB-002 | Planned |
 | PUB-004 | Statistical Validation Under Dependent Observations | PUB-002, PUB-003 | Planned |
 | PUB-005 | Statistical Power and Minimum Detectable Effects | PUB-004 | Planned |
@@ -18,6 +18,6 @@ This roadmap describes the intended sequence of material in this repository. A p
 
 Each technical publication will be considered for release only after its scope, numerical claims, tests, limitations and redistribution rights have been reviewed.
 
-The first technical publication is intended to demonstrate data validation on a small reproducible example. Later studies will build on the same research standards and explicitly identify their inputs, methods and limitations.
+The first technical study demonstrates data validation on a small reproducible synthetic example. Later studies will build on the same research standards and explicitly identify their inputs, methods and limitations.
 
 The roadmap may be revised as research questions develop or external constraints prevent a planned investigation. Revisions should preserve the record of previous publication decisions.
