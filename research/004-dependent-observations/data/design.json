@@ -1,0 +1,20 @@
+{
+  "study_id": "PUB-004",
+  "design_version": 1,
+  "seed": 2026123004,
+  "replicates_per_cell": 2500,
+  "sample_sizes": [240, 960],
+  "bootstrap_resamples": 399,
+  "hac_lags": [12, 24],
+  "block_lengths": [12, 24],
+  "alpha": 0.05,
+  "dgp": [
+    {"name": "iid", "kind": "ar1", "rho": 0.0},
+    {"name": "ar1_moderate", "kind": "ar1", "rho": 0.5},
+    {"name": "ar1_strong", "kind": "ar1", "rho": 0.8},
+    {"name": "overlap_5", "kind": "overlap", "window": 5}
+  ],
+  "oracle_rejection_rate_bounds": [0.02, 0.08],
+  "oracle_empirical_variance_ratio_bounds": [0.85, 1.15],
+  "batch_size": 50
+}

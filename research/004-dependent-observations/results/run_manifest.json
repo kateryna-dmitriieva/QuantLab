@@ -1,0 +1,18 @@
+{
+  "all_oracle_gates_pass": true,
+  "bootstrap_means": 15960000,
+  "cells": 8,
+  "core_csv_sha256": {
+    "calibration_summary.csv": "6b94bb3f054d3bedfd497c4803ce978a8fb157939b4b3e5437735a51114d23a3",
+    "cell_diagnostics.csv": "a9215489b0980b2388e192aae4f5b01371061a586b6de2ddf88887d29a090033",
+    "paired_rejections.csv": "bb86d9df47a9dfe668077062764aa55889fcdffc552fa20cac14257e48388965"
+  },
+  "design_sha256": "8874a989615842e361fd232425243187f2657a991d546d6f5acc40907eced081",
+  "method_evaluations": 120000,
+  "numpy": "2.3.5",
+  "prng": "PCG64 with SeedSequence",
+  "protocol_sha256": "e2abd2c5028d7165da5df180f032351afd6a20d316bf97a1534e4a82821f8706",
+  "python": "3.12.16",
+  "series": 20000,
+  "study_id": "PUB-004"
+}

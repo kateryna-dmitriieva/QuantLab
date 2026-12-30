@@ -29,7 +29,7 @@ Each published study will distinguish assumptions, executed computations, valida
 
 ## Current status
 
-The repository contains foundational research documentation and reproducible synthetic studies on data quality and temporal integrity. Further technical studies will be added after review. It does not yet contain empirical market evidence, executable trading strategies or a validated market model.
+The repository contains foundational research documentation and reproducible synthetic studies on data quality, temporal integrity and statistical calibration under dependent observations. Further technical studies will be added after review. It does not yet contain empirical market evidence, executable trading strategies or a validated market model.
 
 ## Selected research studies
 
@@ -37,6 +37,7 @@ The repository contains foundational research documentation and reproducible syn
 | --- | --- | --- |
 | [PUB-002 - Financial Time Series Data Quality & Validation](research/002-data-quality/README.md) | Designed synthetic OHLC validation | 50 local tests passed; 11 fixture/core files reproduced byte for byte |
 | [PUB-003 - Temporal Integrity & Look-Ahead Bias Prevention](research/003-temporal-integrity/README.md) | Synthetic source availability, revision joins and label boundary | 35 local tests passed; 4 core files reproduced byte for byte |
+| [PUB-004 - Statistical Validation Under Dependent Observations](research/004-dependent-observations/README.md) | Synthetic null calibration for serial dependence and overlapping windows | 20,000 simulated series; 50 local tests passed; 4 core files reproduced byte for byte |
 
 ## Project Founder
 

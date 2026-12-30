@@ -2,6 +2,15 @@
 
 This file records changes to the documentation and research material included in this repository. It does not represent the complete internal research history. Entries identify publication packages, not official GitHub releases.
 
+## PUB-004 - Statistical Validation Under Dependent Observations
+
+- Add a fixed synthetic null-calibration design with eight scenarios and 20,000 independent outer replications.
+- Compare naive IID normal inference, two Bartlett HAC settings, two circular block bootstrap settings and a known-DGP oracle.
+- Report all 48 method/cell results with pointwise Wilson intervals, paired rejection counts, theoretical variance inflation and limitations.
+- Include 50 passing local tests, four reproduced core files and a generated chart; update the project overview and roadmap.
+
+No real market data, trading strategy, order or statistical power claim is included.
+
 ## PUB-003 - Temporal Integrity & Look-Ahead Bias Prevention
 
 - Reuse five exact PUB-002 synthetic-study dependencies, with integrity checks.
