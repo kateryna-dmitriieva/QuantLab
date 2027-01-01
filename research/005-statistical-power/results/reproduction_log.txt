@@ -1,0 +1,94 @@
+Completed iid n=240: exact MDE 0.18084133; max oracle error 0.01031443
+Completed iid n=960: exact MDE 0.09042066; max oracle error 0.01255488
+Completed ar1_moderate n=240: exact MDE 0.31235508; max oracle error 0.01080454
+Completed ar1_moderate n=960: exact MDE 0.15650439; max oracle error 0.00822380
+Completed ar1_strong n=240: exact MDE 0.53747714; max oracle error 0.01342659
+Completed ar1_strong n=960: exact MDE 0.27063334; max oracle error 0.01509484
+Completed overlap_5 n=240: exact MDE 0.40302333; max oracle error 0.01109005
+Completed overlap_5 n=960: exact MDE 0.20201819; max oracle error 0.00853091
+{
+  "all_gates_pass": true,
+  "calibration_scores": 79984,
+  "calibration_series": 39992,
+  "cells": 8,
+  "csv_sha256": {
+    "calibration_summary.csv": "251cbfc4f84463fccaffba480f6fca0cf5458ade56945ea6a02f3f54677a0c1d",
+    "cell_diagnostics.csv": "9568ea47347dd8f14dca4e3e981286ec3e7296226db3e246425e01dd781f29b2",
+    "mde_summary.csv": "624cfc2251b5389341fc77899755bd069c7d247c54eb81bb8a68e2f53b29cf3c",
+    "oracle_planning.csv": "0df93453916f7610762e410c7a678c6a0ff73f110e527551fe0a18719a04de19",
+    "power_curves.csv": "15cc4340b169c94fee2b52f47223285b6d5907a017185075470e095cd45d55a5"
+  },
+  "dependency_manifest_sha256": "f642a33a6c21efa8cfc16b6240ce08f8c695a52542ba7178ca4a1db2b14642df",
+  "design_sha256": "b3639193d67421c2d3b78393ca2d3140730a7320c43bf131f2c098ef51a88067",
+  "evaluation_base_series": 40000,
+  "evaluation_method_decisions": 5400000,
+  "grid_points": 27,
+  "holdout_null_gates_passed": 24,
+  "numpy": "2.3.5",
+  "oracle_power_gates_passed": 8,
+  "oracle_variance_gates_passed": 8,
+  "protocol_sha256": "92cde852827b1a39314d40558300ac5841a910057980cf02a5f59e25af3c27db",
+  "pub004_dependencies": {
+    "data/design.json": "8874a989615842e361fd232425243187f2657a991d546d6f5acc40907eced081",
+    "dependent_study.py": "f95a7a74a4f958b1c474d6fc7370b1735e9a76e606d73ff873f1ddd32aae52ab"
+  },
+  "python": "3.12.16",
+  "study_id": "PUB-005",
+  "total_base_series": 79992
+}
+MATCH power_curves.csv: 15cc4340b169c94fee2b52f47223285b6d5907a017185075470e095cd45d55a5
+MATCH calibration_summary.csv: 251cbfc4f84463fccaffba480f6fca0cf5458ade56945ea6a02f3f54677a0c1d
+MATCH mde_summary.csv: 624cfc2251b5389341fc77899755bd069c7d247c54eb81bb8a68e2f53b29cf3c
+MATCH oracle_planning.csv: 0df93453916f7610762e410c7a678c6a0ff73f110e527551fe0a18719a04de19
+MATCH cell_diagnostics.csv: 9568ea47347dd8f14dca4e3e981286ec3e7296226db3e246425e01dd781f29b2
+MATCH run_manifest.json: 5d722dd58c60646452cc665dfedc6e4e0a7346762441c34a987d5e061588b615
+6/6 core files match byte for byte.
+test_bad_score_rejected (test_power.CalibrationTests.test_bad_score_rejected) ... ok
+test_empirical_rank_unconditional_probability (test_power.CalibrationTests.test_empirical_rank_unconditional_probability) ... ok
+test_insufficient_calibration_rejected (test_power.CalibrationTests.test_insufficient_calibration_rejected) ... ok
+test_rank_boundary_strict (test_power.CalibrationTests.test_rank_boundary_strict) ... ok
+test_rank_exact (test_power.CalibrationTests.test_rank_exact) ... ok
+test_rank_small (test_power.CalibrationTests.test_rank_small) ... ok
+test_rank_ties_conservative (test_power.CalibrationTests.test_rank_ties_conservative) ... ok
+test_stream_reproducibility_and_separation (test_power.CalibrationTests.test_stream_reproducibility_and_separation) ... ok
+test_bad_grid_rejected (test_power.DependencyDesignTests.test_bad_grid_rejected) ... ok
+test_design_matches (test_power.DependencyDesignTests.test_design_matches) ... ok
+test_dgp_mismatch_rejected (test_power.DependencyDesignTests.test_dgp_mismatch_rejected) ... ok
+test_exact_dependency (test_power.DependencyDesignTests.test_exact_dependency) ... ok
+test_grid_exact_endpoints (test_power.DependencyDesignTests.test_grid_exact_endpoints) ... ok
+test_missing_dependency_rejected (test_power.DependencyDesignTests.test_missing_dependency_rejected) ... ok
+test_modified_dependency_rejected (test_power.DependencyDesignTests.test_modified_dependency_rejected) ... ok
+test_sample_size_mismatch_rejected (test_power.DependencyDesignTests.test_sample_size_mismatch_rejected) ... ok
+test_seed_reuse_rejected (test_power.DependencyDesignTests.test_seed_reuse_rejected) ... ok
+test_stream_collision_rejected (test_power.DependencyDesignTests.test_stream_collision_rejected) ... ok
+test_both_tails (test_power.PowerMathTests.test_both_tails) ... ok
+test_correlation_oracle_vs_dense (test_power.PowerMathTests.test_correlation_oracle_vs_dense) ... ok
+test_exact_mde_root (test_power.PowerMathTests.test_exact_mde_root) ... ok
+test_iid_mde_scales_inverse_square_root_n (test_power.PowerMathTests.test_iid_mde_scales_inverse_square_root_n) ... ok
+test_invalid_variance (test_power.PowerMathTests.test_invalid_variance) ... ok
+test_monotonic_power (test_power.PowerMathTests.test_monotonic_power) ... ok
+test_null_exact_alpha (test_power.PowerMathTests.test_null_exact_alpha) ... ok
+test_required_n_all_positive_dependence_models (test_power.PowerMathTests.test_required_n_all_positive_dependence_models) ... ok
+test_required_n_iid_exact_neighbour (test_power.PowerMathTests.test_required_n_iid_exact_neighbour) ... ok
+test_required_n_rejects_negative_rho (test_power.PowerMathTests.test_required_n_rejects_negative_rho) ... ok
+test_symmetric_alternative (test_power.PowerMathTests.test_symmetric_alternative) ... ok
+test_analytical_curve_matches_formula (test_power.PublishedOutputTests.test_analytical_curve_matches_formula) ... ok
+test_complete_grid (test_power.PublishedOutputTests.test_complete_grid) ... ok
+test_counts_and_wilson_arithmetic (test_power.PublishedOutputTests.test_counts_and_wilson_arithmetic) ... ok
+test_diagnostics_and_manifest (test_power.PublishedOutputTests.test_diagnostics_and_manifest) ... ok
+test_holdout_null_reconciles (test_power.PublishedOutputTests.test_holdout_null_reconciles) ... ok
+test_mde_grid_crossings_recompute (test_power.PublishedOutputTests.test_mde_grid_crossings_recompute) ... ok
+test_planning_boundary_recomputed (test_power.PublishedOutputTests.test_planning_boundary_recomputed) ... ok
+test_constant_shift_preserves_se (test_power.SimulationTests.test_constant_shift_preserves_se) ... ok
+test_crossing_first_even_if_nonmonotone (test_power.SimulationTests.test_crossing_first_even_if_nonmonotone) ... ok
+test_crossing_not_reached (test_power.SimulationTests.test_crossing_not_reached) ... ok
+test_reject_strict_and_two_sided (test_power.SimulationTests.test_reject_strict_and_two_sided) ... ok
+test_rejection_bad_standard_error (test_power.SimulationTests.test_rejection_bad_standard_error) ... ok
+test_scores_small_batch_reproducible (test_power.SimulationTests.test_scores_small_batch_reproducible) ... ok
+test_shifted_score_matches_direct_recalculation (test_power.SimulationTests.test_shifted_score_matches_direct_recalculation) ... ok
+test_small_cell_arithmetic_and_threshold_freeze (test_power.SimulationTests.test_small_cell_arithmetic_and_threshold_freeze) ... ok
+
+----------------------------------------------------------------------
+Ran 44 tests in 0.067s
+
+OK

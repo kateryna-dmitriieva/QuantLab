@@ -1,0 +1,25 @@
+{
+  "study_id": "PUB-005",
+  "design_version": 1,
+  "seed": 2027010105,
+  "sample_sizes": [240, 960],
+  "dgp": [
+    {"name": "iid", "kind": "ar1", "rho": 0.0},
+    {"name": "ar1_moderate", "kind": "ar1", "rho": 0.5},
+    {"name": "ar1_strong", "kind": "ar1", "rho": 0.8},
+    {"name": "overlap_5", "kind": "overlap", "window": 5}
+  ],
+  "calibration_replicates_per_cell": 4999,
+  "evaluation_replicates_per_cell": 5000,
+  "calibration_stream": 400,
+  "evaluation_stream": 500,
+  "batch_size": 100,
+  "alpha": 0.05,
+  "target_power": 0.8,
+  "hac_lag": 24,
+  "effect_grid": {"step_thousandths": 25, "max_thousandths": 650},
+  "oracle_planning_effects": [0.1, 0.2],
+  "oracle_and_calibrated_holdout_null_bounds": [0.025, 0.075],
+  "oracle_max_absolute_power_error": 0.03,
+  "oracle_variance_ratio_bounds": [0.85, 1.15]
+}

@@ -8,7 +8,7 @@ This roadmap describes the intended sequence of material in this repository. A p
 | PUB-002 | Financial Time Series Data Quality | PUB-001 | Included (synthetic study) |
 | PUB-003 | Temporal Integrity and Look-Ahead Bias Prevention | PUB-002 | Included (synthetic study) |
 | PUB-004 | Statistical Validation Under Dependent Observations | PUB-002, PUB-003 | Included (synthetic study) |
-| PUB-005 | Statistical Power and Minimum Detectable Effects | PUB-004 | Planned |
+| PUB-005 | Statistical Power and Minimum Detectable Effects | PUB-004 | Included (synthetic study) |
 | PUB-006 | Empirical Market Pattern Discovery: Methodological Findings | PUB-003 to PUB-005 | Planned |
 | PUB-007 | Academic Research and Replication | Relevant data and statistical validation | Planned |
 | PUB-008 | Adaptive Volatility and Regime Detection | Relevant data and statistical validation | Planned |
@@ -18,6 +18,6 @@ This roadmap describes the intended sequence of material in this repository. A p
 
 Each technical publication will be considered for release only after its scope, numerical claims, tests, limitations and redistribution rights have been reviewed.
 
-The first technical study demonstrates data validation on a small reproducible synthetic example. The second technical study reuses the quality-approved synthetic inputs to illustrate temporal integrity. The third technical study introduces a separate Monte Carlo design with known dependence structures to examine null-test calibration. Later studies will build on the same research standards and explicitly identify their inputs, methods and limitations.
+The first technical study demonstrates data validation on a small reproducible synthetic example. The second technical study reuses the quality-approved synthetic inputs to illustrate temporal integrity. The third technical study introduces a separate Monte Carlo design with known dependence structures to examine null-test calibration. The fourth technical study reuses the known synthetic DGPs, independently calibrates thresholds and investigates power, minimum detectable shifts and exact sample-size planning. Later studies will build on the same research standards and explicitly identify their inputs, methods and limitations.
 
 The roadmap may be revised as research questions develop or external constraints prevent a planned investigation. Revisions should preserve the record of previous publication decisions.

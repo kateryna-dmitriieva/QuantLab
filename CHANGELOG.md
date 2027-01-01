@@ -2,6 +2,15 @@
 
 This file records changes to the documentation and research material included in this repository. It does not represent the complete internal research history. Entries identify publication packages, not official GitHub releases.
 
+## PUB-005 - Statistical Power and Minimum Detectable Effects
+
+- Verify two exact PUB-004 dependencies and reuse the four synthetic models at two sample sizes.
+- Calibrate two score thresholds on independent null simulations, then evaluate five methods across 27 mean shifts using a separate evaluation sample.
+- Include 79,992 base series, full rejection curves with pointwise Wilson intervals, calibrated grid crossings, exact Gaussian MDEs and sample-size benchmarks.
+- Include 44 passing local tests, six reproduced core files and two generated figures; update the project overview and roadmap.
+
+No real market data, trading strategy or evidence of empirical market effects is included.
+
 ## PUB-004 - Statistical Validation Under Dependent Observations
 
 - Add a fixed synthetic null-calibration design with eight scenarios and 20,000 independent outer replications.

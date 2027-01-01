@@ -1,0 +1,8 @@
+{
+  "publication": "PUB-004",
+  "source_commit": "88cf795c43ce18f4ea48b17aa6b1e833631b979e",
+  "files": {
+    "dependent_study.py": "f95a7a74a4f958b1c474d6fc7370b1735e9a76e606d73ff873f1ddd32aae52ab",
+    "data/design.json": "8874a989615842e361fd232425243187f2657a991d546d6f5acc40907eced081"
+  }
+}

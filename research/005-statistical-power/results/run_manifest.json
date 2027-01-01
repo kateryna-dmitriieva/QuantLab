@@ -1,0 +1,30 @@
+{
+  "all_gates_pass": true,
+  "calibration_scores": 79984,
+  "calibration_series": 39992,
+  "cells": 8,
+  "csv_sha256": {
+    "calibration_summary.csv": "251cbfc4f84463fccaffba480f6fca0cf5458ade56945ea6a02f3f54677a0c1d",
+    "cell_diagnostics.csv": "9568ea47347dd8f14dca4e3e981286ec3e7296226db3e246425e01dd781f29b2",
+    "mde_summary.csv": "624cfc2251b5389341fc77899755bd069c7d247c54eb81bb8a68e2f53b29cf3c",
+    "oracle_planning.csv": "0df93453916f7610762e410c7a678c6a0ff73f110e527551fe0a18719a04de19",
+    "power_curves.csv": "15cc4340b169c94fee2b52f47223285b6d5907a017185075470e095cd45d55a5"
+  },
+  "dependency_manifest_sha256": "f642a33a6c21efa8cfc16b6240ce08f8c695a52542ba7178ca4a1db2b14642df",
+  "design_sha256": "b3639193d67421c2d3b78393ca2d3140730a7320c43bf131f2c098ef51a88067",
+  "evaluation_base_series": 40000,
+  "evaluation_method_decisions": 5400000,
+  "grid_points": 27,
+  "holdout_null_gates_passed": 24,
+  "numpy": "2.3.5",
+  "oracle_power_gates_passed": 8,
+  "oracle_variance_gates_passed": 8,
+  "protocol_sha256": "92cde852827b1a39314d40558300ac5841a910057980cf02a5f59e25af3c27db",
+  "pub004_dependencies": {
+    "data/design.json": "8874a989615842e361fd232425243187f2657a991d546d6f5acc40907eced081",
+    "dependent_study.py": "f95a7a74a4f958b1c474d6fc7370b1735e9a76e606d73ff873f1ddd32aae52ab"
+  },
+  "python": "3.12.16",
+  "study_id": "PUB-005",
+  "total_base_series": 79992
+}
