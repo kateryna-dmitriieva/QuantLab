@@ -1,0 +1,19 @@
+{
+  "seed": 600627,
+  "candidates": 64,
+  "alpha": 0.05,
+  "sample_sizes": [240, 960],
+  "serial_rhos": [0.0, 0.8],
+  "cross_correlations": [0.0, 0.6],
+  "mean_shifts": [0.0, 0.2, 0.4],
+  "calibration_replications": 4999,
+  "evaluation_replications": 5000,
+  "methods": ["unadjusted", "bonferroni", "holm", "maxT", "selected_holdout"],
+  "resolution_examples": [
+    {"family": 64, "draws": 999},
+    {"family": 64, "draws": 1279},
+    {"family": 64, "draws": 4999},
+    {"family": 398, "draws": 4999},
+    {"family": 398, "draws": 7959}
+  ]
+}

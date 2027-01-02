@@ -2,6 +2,15 @@
 
 This file records changes to the documentation and research material included in this repository. It does not represent the complete internal research history. Entries identify publication packages, not official GitHub releases.
 
+## PUB-006 - Empirical Market Pattern Discovery: Methodological Findings
+
+- Document selected retrospective process-level findings, including the finite Monte Carlo p-value resolution constraint and the no-admission outcome.
+- Compare unadjusted, Bonferroni, Holm, known-design maxT and selected independent holdout procedures on a fixed synthetic family-level experiment.
+- Include 119,992 generated score vectors, complete rejection and detection results, pointwise Wilson intervals, resolution benchmarks and 116 passing diagnostic gates.
+- Include 30 passing local tests, six reproduced core files and two generated figures; update the project overview and roadmap.
+
+No raw market data, candidate logic, market-effect estimate, executable strategy or trading performance is included. The retrospective empirical calculations are not publicly reproduced.
+
 ## PUB-005 - Statistical Power and Minimum Detectable Effects
 
 - Verify two exact PUB-004 dependencies and reuse the four synthetic models at two sample sizes.

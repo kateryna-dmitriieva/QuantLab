@@ -1,0 +1,18 @@
+{
+  "base_score_vectors": 119992,
+  "cells": 8,
+  "design_sha256": "68188b69c545ebfbe891934bba532380fee6cbc5b745839f0890766a246f06a1",
+  "file_sha256": {
+    "calibration.csv": "22566ae699806999ba503020c93c6e18bb276a1b09d15dcd112bcc2cb7f6ccbb",
+    "diagnostics.csv": "4c0dc04e8f0125a340c861eb1e423040bec35981892683e0a570c8bfa6bcbfef",
+    "family_results.csv": "f10a7d3cd5b5d4d8c5797173b3525ba69be7d2e5236916c6bb1350ae5189eab0",
+    "resolution.csv": "2bc744d1d62229555e87ec0e379d5ad5b4e9a14cacdaa8f3163d0abafed3d88d",
+    "selection.csv": "b2b46119e4620f7062d1fff73e80b9345bc745004ffef027477287f48a18b9ee"
+  },
+  "gates_passed": 116,
+  "gates_total": 116,
+  "method_decisions": 600000,
+  "method_rows": 120,
+  "numpy": "2.3.5",
+  "python": "3.12.16"
+}

@@ -1,0 +1,6 @@
+family,draws,minimum_p,minimum_adjusted_p,minimum_draws,holm_first_step_possible
+64,999,0.001,0.064,1279,False
+64,1279,0.00078125,0.05,1279,True
+64,4999,0.0002,0.0128,1279,True
+398,4999,0.0002,0.0796,7959,False
+398,7959,0.0001256281407035176,0.05,7959,True

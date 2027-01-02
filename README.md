@@ -29,7 +29,7 @@ Each published study will distinguish assumptions, executed computations, valida
 
 ## Current status
 
-The repository contains foundational research documentation and reproducible synthetic studies on data quality, temporal integrity, statistical calibration under dependent observations, and statistical power and minimum detectable effects. Further technical studies will be added after review. It does not yet contain empirical market evidence, executable trading strategies or a validated market model.
+The repository contains foundational research documentation and reproducible synthetic studies on data quality, temporal integrity, statistical calibration under dependent observations, and statistical power and minimum detectable effects. It also contains a retrospective methodological note from internal empirical research and a reproducible synthetic study of multiple testing and candidate confirmation. Private market inputs and effect estimates are not included. No validated empirical market effect, executable trading strategy or validated market model is claimed. Further technical studies will be added after review.
 
 ## Selected research studies
 
@@ -39,6 +39,7 @@ The repository contains foundational research documentation and reproducible syn
 | [PUB-003 - Temporal Integrity & Look-Ahead Bias Prevention](research/003-temporal-integrity/README.md) | Synthetic source availability, revision joins and label boundary | 35 local tests passed; 4 core files reproduced byte for byte |
 | [PUB-004 - Statistical Validation Under Dependent Observations](research/004-dependent-observations/README.md) | Synthetic null calibration for serial dependence and overlapping windows | 20,000 simulated series; 50 local tests passed; 4 core files reproduced byte for byte |
 | [PUB-005 - Statistical Power and Minimum Detectable Effects](research/005-statistical-power/README.md) | Synthetic power, independent null calibration and exact Gaussian sample-size benchmarks | 79,992 base series; 44 local tests passed; 6 core files reproduced byte for byte |
+| [PUB-006 - Empirical Market Pattern Discovery: Methodological Findings](research/006-market-pattern-discovery/README.md) | Retrospective methodological note and synthetic family-level discovery experiment | 119,992 synthetic score vectors; 30 local tests passed; 6 core files reproduced byte for byte |
 
 ## Project Founder
 

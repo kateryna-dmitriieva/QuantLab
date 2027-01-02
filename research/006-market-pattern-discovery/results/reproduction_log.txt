@@ -1,0 +1,60 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "design_sha256": "68188b69c545ebfbe891934bba532380fee6cbc5b745839f0890766a246f06a1",
+  "cells": 8,
+  "base_score_vectors": 119992,
+  "method_rows": 120,
+  "method_decisions": 600000,
+  "gates_passed": 116,
+  "gates_total": 116,
+  "file_sha256": {
+    "calibration.csv": "22566ae699806999ba503020c93c6e18bb276a1b09d15dcd112bcc2cb7f6ccbb",
+    "diagnostics.csv": "4c0dc04e8f0125a340c861eb1e423040bec35981892683e0a570c8bfa6bcbfef",
+    "family_results.csv": "f10a7d3cd5b5d4d8c5797173b3525ba69be7d2e5236916c6bb1350ae5189eab0",
+    "resolution.csv": "2bc744d1d62229555e87ec0e379d5ad5b4e9a14cacdaa8f3163d0abafed3d88d",
+    "selection.csv": "b2b46119e4620f7062d1fff73e80b9345bc745004ffef027477287f48a18b9ee"
+  }
+}
+PASS byte equality: family_results.csv
+PASS byte equality: calibration.csv
+PASS byte equality: selection.csv
+PASS byte equality: resolution.csv
+PASS byte equality: diagnostics.csv
+PASS byte equality: run_manifest.json
+test_ar_inflation (test_discovery.DiscoveryTests.test_ar_inflation) ... ok
+test_ar_variance (test_discovery.DiscoveryTests.test_ar_variance) ... ok
+test_bad_shape (test_discovery.DiscoveryTests.test_bad_shape) ... ok
+test_critical (test_discovery.DiscoveryTests.test_critical) ... ok
+test_design (test_discovery.DiscoveryTests.test_design) ... ok
+test_holdout_development_gate (test_discovery.DiscoveryTests.test_holdout_development_gate) ... ok
+test_holdout_direction (test_discovery.DiscoveryTests.test_holdout_direction) ... ok
+test_holdout_no_replacement (test_discovery.DiscoveryTests.test_holdout_no_replacement) ... ok
+test_holm_order_restored (test_discovery.DiscoveryTests.test_holm_order_restored) ... ok
+test_holm_stepdown_advantage (test_discovery.DiscoveryTests.test_holm_stepdown_advantage) ... ok
+test_holm_stops (test_discovery.DiscoveryTests.test_holm_stops) ... ok
+test_iid_variance (test_discovery.DiscoveryTests.test_iid_variance) ... ok
+test_independent_streams (test_discovery.DiscoveryTests.test_independent_streams) ... ok
+test_invalid_scores (test_discovery.DiscoveryTests.test_invalid_scores) ... ok
+test_manifest (test_discovery.DiscoveryTests.test_manifest) ... ok
+test_max_invalid_rank (test_discovery.DiscoveryTests.test_max_invalid_rank) ... ok
+test_max_rank (test_discovery.DiscoveryTests.test_max_rank) ... ok
+test_max_threshold_equality (test_discovery.DiscoveryTests.test_max_threshold_equality) ... ok
+test_metrics_alternative (test_discovery.DiscoveryTests.test_metrics_alternative) ... ok
+test_metrics_null (test_discovery.DiscoveryTests.test_metrics_null) ... ok
+test_nonfinite (test_discovery.DiscoveryTests.test_nonfinite) ... ok
+test_published_diagnostics (test_discovery.DiscoveryTests.test_published_diagnostics) ... ok
+test_resolution_boundary (test_discovery.DiscoveryTests.test_resolution_boundary) ... ok
+test_resolution_impossible (test_discovery.DiscoveryTests.test_resolution_impossible) ... ok
+test_results_complete (test_discovery.DiscoveryTests.test_results_complete) ... ok
+test_scores_covariance (test_discovery.DiscoveryTests.test_scores_covariance) ... ok
+test_scores_reproducibility (test_discovery.DiscoveryTests.test_scores_reproducibility) ... ok
+test_tie_break (test_discovery.DiscoveryTests.test_tie_break) ... ok
+test_variance_bad (test_discovery.DiscoveryTests.test_variance_bad) ... ok
+test_wilson_endpoints (test_discovery.DiscoveryTests.test_wilson_endpoints) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.057s
+
+OK
+PASS: all six core files reproduced and all tests passed.
